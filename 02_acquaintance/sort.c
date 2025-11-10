@@ -61,10 +61,12 @@ bool sorted(double *A, size_t len) {
 
 int main(int argc, char *argv[argc + 1]) {
   size_t len = argc - 1;
+  int a;
   double *A = malloc(len * sizeof(double));
   double *B = malloc(len * sizeof(double));
   parse_args(argc, argv, A);
   mysort(A, B, len);
+  free(B);
   bool success = sorted(A, len);
   if (success) {
     puts("Success\n");
@@ -74,6 +76,7 @@ int main(int argc, char *argv[argc + 1]) {
   for (size_t i = 0; i < argc - 1; ++i) {
     printf("%f, ", A[i]);
   }
+  free(A);
 
   return EXIT_SUCCESS;
 }
