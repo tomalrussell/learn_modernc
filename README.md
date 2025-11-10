@@ -3,6 +3,11 @@
 Notes from following [Gustedt (2025)](https://inria.hal.science/hal-02383654)
 Modern C.
 
+For reference, see also:
+- [C Standard Library headers](https://en.cppreference.com/w/c/header.html)
+- [C Standard drafts](https://www.open-std.org/jtc1/sc22/wg14/www/projects#9899)
+  e.g. [n3220](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf) for C23
+
 Consider looking into your OS' ways of providing C compilers.
 
 Cross-platform with VSCode
