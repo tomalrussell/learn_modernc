@@ -15,7 +15,9 @@ Cross-platform with VSCode
 
 - [C/C++ for VSCode](https://code.visualstudio.com/docs/languages/cpp)
 - set `clang_format_fallbackStyle` to `{ BasedOnStyle: Google, IndentWidth: 4, ColumnLimit: 80 }`
-  Cross-platform with conda:
+
+Cross-platform with conda:
+
 - `micromamba env create -n modernc -c conda-forge gcc`
 
 Windows:
@@ -105,7 +107,7 @@ Consider
 
 ## Extensions
 
-https://docs.python.org/3/extending/extending.html
-http://adv-r.had.co.nz/C-interface.html
-https://github.com/hadley/r-internals/blob/master/vectors.md
-https://cran.r-project.org/doc/manuals/r-release/R-ints.html
+- https://docs.python.org/3/extending/extending.html
+- http://adv-r.had.co.nz/C-interface.html
+- https://github.com/hadley/r-internals/blob/master/vectors.md
+- https://cran.r-project.org/doc/manuals/r-release/R-ints.html
