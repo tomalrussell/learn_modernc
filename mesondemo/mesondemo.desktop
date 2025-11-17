@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=mesondemo
+Exec=~/projects/1_learn/learn_modernc/mesondemo/build/mesondemo
+Terminal=false
+Type=Application
+Comment=Example GNOME app
