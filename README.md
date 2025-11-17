@@ -4,6 +4,7 @@ Notes from following [Gustedt (2025)](https://inria.hal.science/hal-02383654)
 Modern C.
 
 For reference, see also:
+- [C language reference](https://en.cppreference.com/w/c/language.html)
 - [C Standard Library headers](https://en.cppreference.com/w/c/header.html)
 - [C Standard drafts](https://www.open-std.org/jtc1/sc22/wg14/www/projects#9899)
   e.g. [n3220](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf) for C23
@@ -86,3 +87,25 @@ CompileFlags:
   }
 ]
 ```
+
+## Notes on distribution and dependencies
+
+Look into:
+- [meson](https://mesonbuild.com/Tutorial.html) and WrapDB
+- [conan](https://docs.conan.io/2/) - client-server, package/recipe/binaries
+- cmake (`find_package`, pkg-config)
+- [nix](https://nix.dev/tutorials/first-steps/)
+- SCons, make
+
+Consider
+- binary distribution (multi-arch build + release)
+- static v dynamic linking
+- API/ABI consistency
+
+
+## Extensions
+
+https://docs.python.org/3/extending/extending.html
+http://adv-r.had.co.nz/C-interface.html
+https://github.com/hadley/r-internals/blob/master/vectors.md
+https://cran.r-project.org/doc/manuals/r-release/R-ints.html
