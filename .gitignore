@@ -3,10 +3,12 @@
 .clangd
 
 # Executables
-01_encounter/getting-started
-02_acquaintance/pi
-02_acquaintance/numderiv
-02_acquaintance/unionfind
-02_acquaintance/heron
-02_acquaintance/size
-02_acquaintance/sort
+build
+*.asm
+*.so
+01_encounter/*
+!01_encounter/*.c
+!01_encounter/*.md
+02_acquaintance/*
+!02_acquaintance/*.c
+!02_acquaintance/*.md
